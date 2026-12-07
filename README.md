@@ -5,6 +5,7 @@ Web Developer | Graphic Design
 ------------------------------
 
 I am a Developer with a strong background in Graphic Design.
+
 I started my coding journey a year ago, bringing my eye for aesthetics into the tech world. I focus on bridging the
 
 gap between beautiful design and clean code to build modern web apps.
